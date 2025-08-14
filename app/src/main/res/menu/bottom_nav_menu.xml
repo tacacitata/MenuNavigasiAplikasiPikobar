@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home_selector"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/navigation_pesan"
+        android:icon="@drawable/ic_pesan_selector"
+        android:title="Pesan" />
+
+    <item
+        android:id="@+id/placeholder"
+        android:title="Menu"
+        android:enabled="false"/>
+
+    <item
+        android:id="@+id/navigation_faq"
+        android:icon="@drawable/ic_faq_selector"
+        android:title="FAQ" />
+    <item
+        android:id="@+id/navigation_profil"
+        android:icon="@drawable/ic_akun_selector"
+        android:title="Profil" />
+</menu>
